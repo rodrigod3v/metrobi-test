@@ -8,7 +8,6 @@ test.describe('Security Pentest - Basic Checks', () => {
         // Basic security headers check
         console.log('Security Headers:', JSON.stringify(headers, null, 2));
 
-        // These are common senior QA security checks
         // expect(headers['strict-transport-security']).toBeDefined();
         // expect(headers['x-frame-options']).toBeDefined();
     });
