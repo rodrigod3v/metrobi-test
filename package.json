@@ -1,0 +1,30 @@
+{
+  "name": "metrobi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:functional": "npx playwright test --project=functional",
+    "test:performance": "npx playwright test --project=performance",
+    "test:a11y": "npx playwright test --project=accessibility",
+    "test:security": "npx playwright test --project=security",
+    "report": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodrigod3v/metrobi-qa-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rodrigod3v/metrobi-qa-test/issues"
+  },
+  "homepage": "https://github.com/rodrigod3v/metrobi-qa-test#readme",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3"
+  }
+}
