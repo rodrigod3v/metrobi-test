@@ -1,0 +1,11 @@
+# Oh My Ag / Serena
+.serena/
+.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
