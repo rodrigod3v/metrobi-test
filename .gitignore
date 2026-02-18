@@ -1,5 +1,6 @@
 # Oh My Ag / Serena
 .serena/
+.agent/
 .env
 
 # Node
